@@ -15,7 +15,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:/Users/Shivram/AppData/Local/Microsoft/WindowsApps/python.exe app.py'
+                bat 'C:\Users\Shivram\AppData\Local\Programs\Python\Python313\python.exe app.py'
             }
         }
 
