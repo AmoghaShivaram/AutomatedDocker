@@ -2,7 +2,7 @@ pipeline {
     agent any
     environment {
         REGISTRY = "localhost:5000"
-        IMAGE_NAME = "amoghas-app"
+        IMAGE_NAME = "aditi-app"
     }
     stages {
         stage('1. Checkout Code') {
